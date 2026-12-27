@@ -29,8 +29,7 @@ Banking-Customer-Retention-Analysis/
 │   ├── churn_by_tenure.png
 │   ├── salary_vs_churn.png
 │   └── products_vs_churn.png
-├── powerbi/
-│   └── Bank_Customer_Retention_Report.pbix
+├── Bank_Customer_Retention_Report.pbix
 └── Banking_Retention_Analysis_Notebook.ipynb
 ```
 
@@ -60,7 +59,7 @@ See full code and insights in the notebook:
 
 An interactive dashboard offering insights into churn patterns, product use, and retention strategies.
 
-📁 [Download Power BI Dashboard](powerbi/Bank_Customer_Retention_Report.pbix)
+📁 [Download Power BI Dashboard](Bank_Customer_Retention_Report.pbix)
 
 ---
 
